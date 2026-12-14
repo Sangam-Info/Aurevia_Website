@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us | Aurevia Consultancy Services</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body id="top" class="page-contact">
+    <header class="site-header">
+      <div class="site-header__container">
+        <a class="site-header__brand" href="index.html#top" aria-label="Aurevia Consultancy Services home">
+          <img class="site-header__logo" src="img/logo.png" alt="Aurevia Consultancy Service" />
+        </a>
+
+        <div class="site-header__menu" id="site-menu">
+          <nav class="site-header__nav" aria-label="Primary navigation">
+            <a href="index.html#home" class="site-header__link">Home</a>
+            <a href="expertise.html" class="site-header__link">Our Expertise</a>
+            <a href="about.html" class="site-header__link">About Aurevia</a>
+            <a href="approach.html" class="site-header__link">Our approach</a>
+            <a href="contact.html" class="site-header__link site-header__link--active" aria-current="page">Contact us</a>
+          </nav>
+
+          <div class="site-header__actions">
+            <a class="site-header__cta-btn" href="index.html#contact">
+              <span>Get in touch</span>
+              <span class="liquid" aria-hidden="true"></span>
+            </a>
+          </div>
+        </div>
+
+        <button class="site-header__menu-btn" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Open menu">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="home">
+      <section class="hero-section" aria-labelledby="contact-hero-title">
+        <div class="hero-section__container">
+          <div class="hero-section__content">
+            <p class="hero-section__subtitle">AUREVIA / GET IN TOUCH</p>
+            <h1 class="hero-section__title" id="contact-hero-title">
+              <span class="hero-section__title-line">Let’s start</span>
+              <span class="hero-section__title-line"><em>with your goals.</em></span>
+            </h1>
+            <p class="hero-section__description">
+              Tell us what you’re working on and how we can help. You can also reach us at
+              <a href="mailto:info@aureviacs.com">info@aureviacs.com</a>.
+            </p>
+            <div class="hero-section__actions">
+              <a class="hero-section__btn hero-section__btn--primary" href="#contact-form">
+                <span>Start a conversation</span>
+                <span class="liquid" aria-hidden="true"></span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-page__form-section" id="contact-form" aria-labelledby="contact-form-title">
+        <div class="contact-page__form-card">
+          <p class="contact-dialog__eyebrow">AUREVIA / GET IN TOUCH</p>
+          <h2 class="contact-dialog__title" id="contact-form-title">
+            <span>Let’s start</span>
+            <em>with your goals.</em>
+          </h2>
+          <p class="contact-dialog__description">
+            Tell us what you’re working on and how we can help. You can also reach us at
+            <a href="mailto:info@aureviacs.com">info@aureviacs.com</a>.
+          </p>
+
+          <form class="contact-dialog__form" id="contact-enquiry-form">
+            <div class="contact-dialog__fields">
+              <label>
+                Your name
+                <input name="name" type="text" autocomplete="name" required />
+              </label>
+              <label>
+                Work email
+                <input name="email" type="email" autocomplete="email" required />
+              </label>
+              <label class="contact-dialog__field--full">
+                Area of interest
+                <select name="interest" required>
+                  <option value="" selected disabled>Select an area</option>
+                  <option>SAP BPC</option>
+                  <option>SAP Analytics Cloud</option>
+                  <option>Group Reporting</option>
+                  <option>SAP Datasphere</option>
+                  <option>SAP BW</option>
+                  <option>SAP PaPM</option>
+                </select>
+              </label>
+            </div>
+
+            <div class="contact-dialog__discussion">
+              <h3>Let’s discuss</h3>
+              <label for="contact-enquiry-details">Requirement details <span>(optional)</span></label>
+              <textarea id="contact-enquiry-details" name="details" rows="4"></textarea>
+            </div>
+
+            <div class="contact-dialog__actions">
+              <p class="contact-dialog__status" role="status" aria-live="polite"></p>
+              <button class="contact-dialog__submit" type="submit">Send enquiry</button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__container">
+        <div class="site-footer__main">
+          <div class="site-footer__brand">
+            <a class="site-footer__logo-link" href="index.html#top" aria-label="Aurevia Consultancy Services home">
+              <img src="img/logo.png" alt="Aurevia Consultancy Services" />
+            </a>
+            <p>Planning, reporting and data solutions for a clearer business future.</p>
+          </div>
+
+          <div class="site-footer__contact">
+            <p class="site-footer__heading">Let’s move forward</p>
+            <p>Have a planning or reporting challenge? Let’s talk about what’s possible.</p>
+            <a class="site-footer__contact-link" href="#contact-form">
+              Start a conversation <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="site-footer__bottom">
+          <p>© <span data-current-year></span> Aurevia Consultancy Services. All rights reserved.</p>
+          <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
